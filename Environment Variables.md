@@ -45,4 +45,4 @@ does not exist in the filesystem.
 The local name of the sponsorship packet, to be stored in the website/static
 folder. If this file exists, it will be used. Otherwise, it will be
 re-downloaded from `SPONSORSHIP_PACKET_URL`.
-Must be set regardless of whether `SPONSORSHIP_PACKET_URL` is set.
+It defaults to `sponsorship.pdf`.
